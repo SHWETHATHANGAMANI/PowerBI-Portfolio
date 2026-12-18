@@ -46,5 +46,5 @@ Each dashboard includes:
 ---
 
 ## 📫 Contact
-- LinkedIn: *(add your LinkedIn profile link here)*
+- LinkedIn:[ *(add your LinkedIn profile link here)*](https://www.linkedin.com/in/shwetha-t-4a6786206/)
 
